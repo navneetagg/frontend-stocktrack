@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL:  'https://backend-stocktrack.onrender.com'
+    baseURL:  'https://backend-stocktrack.onrender.com/api'
 });
 
 export const getProducts = () => API.get('/products');
